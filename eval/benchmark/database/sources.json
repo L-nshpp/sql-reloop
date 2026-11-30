@@ -1,0 +1,18 @@
+{
+  "tpch": {
+    "url": "https://github.com/gregrahn/tpch-kit",
+    "commit": "852ad0a5ee31ebefeed884cea4188781dd9613a3"
+  },
+  "tpcds": {
+    "url": "https://github.com/gregrahn/tpcds-kit",
+    "commit": "5a3a81796992b725c2a8b216767e142609966752"
+  },
+  "dsb": {
+    "url": "https://github.com/microsoft/dsb",
+    "commit": "ec9a156ceee923db1114cbe388f6183b53d49787"
+  },
+  "calcite": {
+    "url": "https://github.com/eidos06/SlabCity",
+    "commit": "d57a516d7249869c0c61e44f88795e1ce952e31d"
+  }
+}

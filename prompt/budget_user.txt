@@ -1,0 +1,3 @@
+Budget update (including the upcoming turn):
+Remaining assistant turns: {turns_left}
+Remaining tool calls: {tools_left}

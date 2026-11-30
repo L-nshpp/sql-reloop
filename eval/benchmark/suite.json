@@ -1,0 +1,38 @@
+{
+  "name": "evaluation455",
+  "evaluation_queries": 455,
+  "stored_queries": 455,
+  "groups": {
+    "tpch": {
+      "path": "queries/tpch.jsonl",
+      "queries": 21,
+      "database": "tpch"
+    },
+    "tpcds": {
+      "path": "queries/tpcds.jsonl",
+      "queries": 96,
+      "database": "tpcds"
+    },
+    "dsb": {
+      "path": "queries/dsb.jsonl",
+      "queries": 38,
+      "database": "dsb"
+    },
+    "effisql_tpch": {
+      "path": "queries/effisql_tpch.jsonl",
+      "queries": 100,
+      "database": "tpch"
+    },
+    "effisql_tpcds": {
+      "path": "queries/effisql_tpcds.jsonl",
+      "queries": 100,
+      "database": "tpcds"
+    },
+    "calcite": {
+      "path": "queries/calcite100.jsonl",
+      "queries": 100,
+      "database": "calcite",
+      "evaluation_queries": 100
+    }
+  }
+}

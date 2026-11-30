@@ -1,0 +1,4 @@
+The training extensions in rl/trainer.py and rl/fsdp_checkpoint.py
+adapt verl integration code, copyright Bytedance Ltd. and/or its affiliates,
+licensed under Apache License 2.0; see LICENSE.verl. Existing notices in source files
+are preserved. No license has been selected for this project's original code.

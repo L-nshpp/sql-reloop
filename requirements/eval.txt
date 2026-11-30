@@ -1,0 +1,2 @@
+psycopg2-binary==2.9.13
+sqlglot==30.18.0

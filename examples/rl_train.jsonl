@@ -1,0 +1,1 @@
+{"query_id":"example_train","database":"tpch","base_sql":"SELECT count(*) FROM customer"}

@@ -1,0 +1,13 @@
+{
+  "port": 18570,
+  "token_file": "/path/to/private/rpc-token",
+  "db_dsn_map": "/path/to/private/databases.json",
+  "output_dir": "outputs/evaluator",
+  "db_concurrency": 8,
+  "terminal_concurrency": 8,
+  "max_sessions": 64,
+  "terminal_max_attempts": 3,
+  "db_timeout_sec": 300,
+  "compare_row_limit": 10000000,
+  "timing_policy": "adaptive_10s_60s_v1"
+}

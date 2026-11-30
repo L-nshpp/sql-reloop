@@ -1,0 +1,25 @@
+# Formal v17 = the original v16 scalarization + pinned SFT-reference length shaping.
+# The underlying policy ID is retained for compatibility with the original runtime.
+evaluator_url: ${oc.env:SQL_EVALUATOR_URL,http://127.0.0.1:18570}
+evaluator_token_file: ${oc.env:SQL_RL_EVALUATOR_TOKEN_FILE}
+reward_policy: sql_performance_first_v16_sft_reference_length_v1
+teacher_reference_path: ${oc.env:SQL_TEACHER_REFERENCES}
+teacher_reference_sha256: 17b45dfeda569cb1c319d9216ebb2e1338efa2c013fd55508a02fd5ec37bb8f2
+reference_length:
+  path: ${oc.env:SQL_LENGTH_REFERENCES}
+  sha256: 94b67bb89eb679a4848498f53ff82e2de3d68d608c8034388a49195ffab612d3
+  beta: 0.05
+  floor_tokens: 512
+  negative_cap: 0.1
+  positive_cap: 0.02
+  version: sft_reference_length_v1
+shared_terminal_timing: true
+rpc_timeout_sec: 3600
+rpc_max_attempts: 3
+admission_timeout_sec: 7200
+operation_wait_timeout_sec: 7200
+db_timeout_sec: 300
+compare_row_limit: 10000000
+database_scale: 1
+max_turns: 8
+max_tools: 6

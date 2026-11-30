@@ -1,0 +1,1 @@
+{"messages": [{"role": "user", "content": "Optimize SELECT 1."}, {"role": "assistant", "content": "SELECT 1;"}]}

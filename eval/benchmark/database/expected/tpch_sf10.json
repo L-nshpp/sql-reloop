@@ -1,0 +1,56 @@
+{
+  "database": "tpch",
+  "scale_factor": 10,
+  "postgresql_version": "PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+  "schema_policy": "preserved source table columns and nullability; no added indexes or constraints",
+  "tables": [
+    {
+      "table": "customer",
+      "rows": 1500000,
+      "raw_sha256": "06c23df7cd078f95491ce1c6f075cb4d23af8e14d3ad089a9adffe5b4800cad9",
+      "raw_bytes": 243347642
+    },
+    {
+      "table": "lineitem",
+      "rows": 59986052,
+      "raw_sha256": "b7003c61280181419419a8028cecda7b85fc8accbc3763599fa32200c2f9666c",
+      "raw_bytes": 7715741636
+    },
+    {
+      "table": "nation",
+      "rows": 25,
+      "raw_sha256": "7d47bc9397da331054fa92b8fb92e4c074004bad72dcbb893012093218dccf6c",
+      "raw_bytes": 2199
+    },
+    {
+      "table": "orders",
+      "rows": 15000000,
+      "raw_sha256": "6493d81ed361d1e31055a96a44659902948090e33f5a163e62a3b071ec567c04",
+      "raw_bytes": 1734195031
+    },
+    {
+      "table": "part",
+      "rows": 2000000,
+      "raw_sha256": "43a6d487ec938e7b11b2fe57cc1c0db6a70f4ba0c5c64fcad0c790ddcb49be27",
+      "raw_bytes": 241336157
+    },
+    {
+      "table": "partsupp",
+      "rows": 8000000,
+      "raw_sha256": "f2c9a000de9fe326300d5709ae08c714c724c3626d6077505990dd3037372e0e",
+      "raw_bytes": 1196850769
+    },
+    {
+      "table": "region",
+      "rows": 5,
+      "raw_sha256": "5a7c2fe9718db00ff5e5bc82a9ebfa8abc492cc75260d3c0ffb411974f235ab0",
+      "raw_bytes": 384
+    },
+    {
+      "table": "supplier",
+      "rows": 100000,
+      "raw_sha256": "689961f81ddef971c34256948446d2c8e47b7d5f1ffa3350cf3220ca5bd46998",
+      "raw_bytes": 14076368
+    }
+  ]
+}

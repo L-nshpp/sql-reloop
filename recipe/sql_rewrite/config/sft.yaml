@@ -1,0 +1,49 @@
+data:
+  train_files: ${oc.env:SQL_SFT_TRAIN_FILE}
+  val_files: ${oc.env:SQL_SFT_VAL_FILE}
+  train_batch_size: 16
+  micro_batch_size_per_gpu: 1
+  max_length: 32768
+  max_token_len_per_gpu: 32768
+  truncation: error
+  messages_key: messages
+  tools_key: tools
+  num_workers: 4
+  enable_thinking_default: false
+  ignore_input_ids_mismatch: false
+  apply_chat_template_kwargs:
+    enable_thinking: false
+  custom_cls:
+    path: pkg://recipe.sql_rewrite.sft_dataset
+    name: AuditedMultiTurnSFTDataset
+engine:
+  strategy: fsdp2
+  offload_policy: true
+  ulysses_sequence_parallel_size: 1
+  model_dtype: bfloat16
+  dtype: bfloat16
+  use_torch_compile: true
+  seed: 1
+model:
+  path: ${oc.env:MODEL_PATH}
+  external_lib: rl.fsdp_checkpoint
+  use_remove_padding: true
+  enable_gradient_checkpointing: true
+  lora_rank: 0
+optim:
+  lr: 5.0e-5
+  weight_decay: 0.01
+  lr_scheduler_type: constant
+  lr_warmup_steps_ratio: 0.0
+trainer:
+  project_name: sql_agentic_sft
+  experiment_name: sft
+  logger: [console]
+  total_epochs: 3
+  total_training_steps: null
+  save_freq: 50
+  test_freq: after_each_epoch
+  seed: 1
+  n_gpus_per_node: 4
+  resume_mode: disable
+  resume_from_path: null

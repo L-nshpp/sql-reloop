@@ -1,0 +1,8 @@
+{
+  "name": "sql_rewrite_eval",
+  "model": "sql-agent",
+  "base_url": "http://127.0.0.1:8000/v1",
+  "wire_api": "chat_completions",
+  "temperature": 0.0,
+  "reasoning_effort": "none"
+}

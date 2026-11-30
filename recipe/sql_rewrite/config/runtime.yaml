@@ -1,0 +1,31 @@
+data:
+  apply_chat_template_kwargs:
+    enable_thinking: false
+  dataloader_num_workers: 4
+  seed: 42
+actor_rollout_ref:
+  model:
+    external_lib: rl.fsdp_checkpoint
+    enable_gradient_checkpointing: true
+    use_remove_padding: true
+  actor:
+    fsdp_config:
+      param_offload: true
+      optimizer_offload: true
+    entropy_from_logits_with_chunking: true
+  ref:
+    log_prob_micro_batch_size_per_gpu: 1
+    fsdp_config:
+      param_offload: true
+  rollout:
+    tensor_model_parallel_size: 2
+    gpu_memory_utilization: 0.5
+    max_num_seqs: 32
+    log_prob_micro_batch_size_per_gpu: 1
+    calculate_log_probs: true
+ray_kwargs:
+  ray_init:
+    num_cpus: 32
+    include_dashboard: false
+    _temp_dir: /tmp/ray_sql_v17
+    object_store_memory: 17179869184

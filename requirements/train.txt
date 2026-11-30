@@ -1,0 +1,19 @@
+# Observed training stack; install the compatible verl source separately.
+# CUDA 12.8 / Python 3.12 were used. flash-attn 2.8.3 is an optional separate build.
+torch==2.8.0
+vllm==0.11.0
+transformers==4.57.1
+tensordict==0.10.0
+peft==0.17.1
+torchdata==0.11.0
+datasets==4.2.0
+accelerate==1.10.1
+ray[default]==2.49.2
+hydra-core==1.3.2
+pandas==2.3.3
+pyarrow==21.0.0
+numpy==1.26.4
+wandb==0.22.2
+tensorboard==2.20.0
+einops==0.8.2
+packaging==25.0

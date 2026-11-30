@@ -1,0 +1,13 @@
+## Task
+
+Database: {database}
+Scale factor: {scale}
+
+Remaining assistant turns: {turns_left}
+Remaining tool calls: {tools_left}
+
+## Base SQL
+```sql
+{base_sql}
+```
+Optimize the query using the available tools.

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sql-agentic-recipe"
+version = "0.2.0"
+description = "A verl recipe for agentic SQL optimization with SFT, v17 GRPO, and evaluation"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["sqlglot==30.18.0", "psycopg2-binary==2.9.13"]
+
+[project.optional-dependencies]
+data = ["pyarrow>=19", "pandas>=2,<3"]
+recipe = ["hydra-core==1.3.2", "numpy<2"]
+dev = ["ruff==0.11.13", "build>=1.2,<2"]
+
+[project.scripts]
+sql-filter = "recipe.sql_rewrite.filter_data:main"
+sql-prepare-data = "recipe.sql_rewrite.prepare_data:main"
+sql-train-grpo = "recipe.sql_rewrite.train_grpo:main"
+sql-train-sft = "recipe.sql_rewrite.train_sft:main"
+sql-evaluate = "eval.__main__:main"
+
+[tool.setuptools.packages.find]
+include = ["rl*", "eval*", "recipe*", "prompt*"]
+
+[tool.setuptools.package-data]
+prompt = ["*.txt", "*.json"]
+eval = ["configs/*.json", "benchmark/*.json", "benchmark/*.md", "benchmark/queries/*.jsonl", "benchmark/database/*.json", "benchmark/database/*.md", "benchmark/database/expected/*.json", "benchmark/database/schema/*.sql", "benchmark/database/licenses/*.txt"]
+"recipe.sql_rewrite" = ["config/*.yaml", "config/*.json", "*.txt"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+extend-exclude = ["build", "dist"]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I"]
+ignore = ["E741"]
+

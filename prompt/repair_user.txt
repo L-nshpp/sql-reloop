@@ -1,0 +1,37 @@
+The incorrect candidate SQL below was compared with the base SQL, and the supplied feedback reports a MISMATCH. Repair the candidate so that it preserves the base SQL's result semantics. Semantic correctness takes priority over further optimization.
+
+In your explanation:
+- Describe the discrepancy shown by the comparison feedback.
+- Compare the incorrect candidate with the base SQL to identify the SQL behavior responsible for the discrepancy. Connect the diagnosis to the feedback and the relevant expressions or operators. Distinguish observed differences from inferred causes when the evidence is incomplete.
+- Describe the repair and why it restores the affected semantics, including any relevant NULL, duplicate, join, aggregation, type, ordering, or LIMIT/OFFSET behavior.
+
+Then provide the complete repaired SQL, not a patch or fragment. An explanation in prose followed by one sql code block is sufficient; no fixed explanation headings or JSON output are required. The supplied MISMATCH concerns the incorrect candidate, not the repaired SQL you are producing.
+
+Database: {{ database }}
+Scale factor: {{ database_scale }}
+
+## Schema, constraints, and existing indexes
+```json
+{{ schema_and_indexes_json }}
+```
+
+## Base SQL: semantic reference
+```sql
+{{ original_sql }}
+```
+
+## Incorrect candidate SQL: query to repair
+```sql
+{{ incorrect_candidate_sql }}
+```
+
+## Comparison feedback: base SQL versus incorrect candidate
+```json
+{{ compare_feedback_json }}
+```
+
+## Estimated execution plan of the base SQL
+This plan belongs to the base SQL, not to the incorrect candidate.
+```text
+{{ qep }}
+```

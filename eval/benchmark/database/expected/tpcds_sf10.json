@@ -1,0 +1,152 @@
+{
+  "database": "tpcds",
+  "scale_factor": 10,
+  "postgresql_version": "PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+  "schema_policy": "preserved source table columns and nullability; no added indexes or constraints",
+  "tables": [
+    {
+      "table": "call_center",
+      "rows": 24,
+      "raw_sha256": "66cf088800e326ec3e80f1e22c26305a82ffc0f6a7c9bddfbae41bd17ada5df1",
+      "raw_bytes": 7544
+    },
+    {
+      "table": "catalog_page",
+      "rows": 12000,
+      "raw_sha256": "7df3224dc7d0bab633f22136209113a6265aa8de4a4f9f3b28a5e12987738534",
+      "raw_bytes": 1671048
+    },
+    {
+      "table": "catalog_returns",
+      "rows": 1439749,
+      "raw_sha256": "640008bb1bbaa060db0f7d9df88270f23c08a5c50bd011dd29ef9e11ae57b319",
+      "raw_bytes": 221578692
+    },
+    {
+      "table": "catalog_sales",
+      "rows": 14401261,
+      "raw_sha256": "85aa18e491062eecf3e2041ee7d15e3a2a3b81a1b0dddde36fb1fff56a0df0df",
+      "raw_bytes": 3037884318
+    },
+    {
+      "table": "customer",
+      "rows": 500000,
+      "raw_sha256": "a60297b4793249df509e4abc71598c30a9ec47a4644cd9d5c0f61b15724af16e",
+      "raw_bytes": 66877545
+    },
+    {
+      "table": "customer_address",
+      "rows": 250000,
+      "raw_sha256": "e5169dceadae8bbfd543e12ecffdbaea71860fb14a9e2bf40b7bb75aebbcd492",
+      "raw_bytes": 27707596
+    },
+    {
+      "table": "customer_demographics",
+      "rows": 1920800,
+      "raw_sha256": "8cbef8c4c6279289fd7417d19ff9ab920f951d1609e753cf8733f1f23de6d622",
+      "raw_bytes": 80660096
+    },
+    {
+      "table": "date_dim",
+      "rows": 73049,
+      "raw_sha256": "db3965f52a5d3128eb0859ab913cd53e12658389f88ae0353b189a0fd8d593b5",
+      "raw_bytes": 10317438
+    },
+    {
+      "table": "household_demographics",
+      "rows": 7200,
+      "raw_sha256": "c0c4f83c22fb7982abd78fcfcbdbba2919e6e0a1f628e7592532dac649afb6d2",
+      "raw_bytes": 151653
+    },
+    {
+      "table": "income_band",
+      "rows": 20,
+      "raw_sha256": "a337cf409fd50ea31298d706ba4c81d131c4de1c104f93f7700f5dc13b9e0b5f",
+      "raw_bytes": 328
+    },
+    {
+      "table": "inventory",
+      "rows": 133110000,
+      "raw_sha256": "9c42e852ec0ae7a353254f0374be2bc0e59db8e87a2bd36a34ceed7068473ee7",
+      "raw_bytes": 2762997971
+    },
+    {
+      "table": "item",
+      "rows": 102000,
+      "raw_sha256": "a01f51d300dfe5312e10e985201e4e24fe43ab3b585635e9636f87ec5007298b",
+      "raw_bytes": 28855325
+    },
+    {
+      "table": "promotion",
+      "rows": 500,
+      "raw_sha256": "4b5f2e643a28992c67f0c8734e725ed1b15f1d8c91d1489bf155958fe47c4160",
+      "raw_bytes": 62159
+    },
+    {
+      "table": "reason",
+      "rows": 45,
+      "raw_sha256": "0af283c443611c1958ec6aac2a5abcc248b744c28006477781a31f654e6d64a6",
+      "raw_bytes": 1649
+    },
+    {
+      "table": "ship_mode",
+      "rows": 20,
+      "raw_sha256": "c47fee0e93da3015945d980b0bb5407d22afaacc41e73e561896749eee43cdd5",
+      "raw_bytes": 1113
+    },
+    {
+      "table": "store",
+      "rows": 102,
+      "raw_sha256": "6ea097a5e36ac6fb55ecc704f75f500f21d2e0d3282ea3318478bef8e9117b51",
+      "raw_bytes": 27085
+    },
+    {
+      "table": "store_returns",
+      "rows": 2875432,
+      "raw_sha256": "f8d35756ae17cc0a52485f9da45c6c1c0ce7624e48f6c66cda0ea1d8e1dfee25",
+      "raw_bytes": 338363547
+    },
+    {
+      "table": "store_sales",
+      "rows": 28800991,
+      "raw_sha256": "c3d6b39b15a510f63bb76dda60a04ea92e8030b57775c8a70a1e267c785d25a5",
+      "raw_bytes": 3998921296
+    },
+    {
+      "table": "time_dim",
+      "rows": 86400,
+      "raw_sha256": "190576a4cf641eb5b48f35b1874190f3c35a8813c834f88aee76a5fed9647c45",
+      "raw_bytes": 5107780
+    },
+    {
+      "table": "warehouse",
+      "rows": 10,
+      "raw_sha256": "cb74db75426ede194a2e000962bb6c9c7f41f6777bdc38a634a74c7e28042952",
+      "raw_bytes": 1186
+    },
+    {
+      "table": "web_page",
+      "rows": 200,
+      "raw_sha256": "8daa0b1e3d48b7684acb07b1dc1cf2172fe1f2de368a4c922b2f8e6b011f1706",
+      "raw_bytes": 19331
+    },
+    {
+      "table": "web_returns",
+      "rows": 719217,
+      "raw_sha256": "8dfc0c3d5a21d7adc76d130cebb1756003b292bd05d1dad85e1bddd0308847ee",
+      "raw_bytes": 102056137
+    },
+    {
+      "table": "web_sales",
+      "rows": 7197566,
+      "raw_sha256": "a3e174f57e026f801b1928a1b4501504476f372daca72a977b5345c813fb6a22",
+      "raw_bytes": 1511421369
+    },
+    {
+      "table": "web_site",
+      "rows": 42,
+      "raw_sha256": "850c5407895e60397ce03fdf25358f9b86decd86ae45e92bad476115f2459628",
+      "raw_bytes": 12167
+    }
+  ]
+}

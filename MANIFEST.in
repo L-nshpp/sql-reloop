@@ -1,0 +1,5 @@
+include README.md NOTICE LICENSE.verl .env.example
+recursive-include requirements *.txt
+recursive-include examples *.jsonl
+recursive-include eval/benchmark *.jsonl *.json *.sql *.md *.txt
+global-exclude *.py[cod]

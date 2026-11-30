@@ -1,0 +1,26 @@
+Rewrite the base SQL to reduce its expected execution work while preserving its result semantics.
+
+In your explanation:
+- Identify the likely performance bottleneck using the base SQL and the supplied estimated execution plan. Relate it to the relevant operators or query structure.
+- Describe the selected optimization and how it reduces work, such as intermediate rows, repeated scans, aggregation, sorting, or repeated computation, as applicable to this query.
+- Explain the semantic details that make the rewrite preserve the base query's results.
+
+Then provide the complete optimized SQL. An explanation in prose followed by one sql code block is sufficient; no fixed explanation headings or JSON output are required.
+
+Database: {{ database }}
+Scale factor: {{ database_scale }}
+
+## Schema, constraints, and existing indexes
+```json
+{{ schema_and_indexes_json }}
+```
+
+## Base SQL
+```sql
+{{ original_sql }}
+```
+
+## Estimated execution plan of the base SQL
+```text
+{{ qep }}
+```
