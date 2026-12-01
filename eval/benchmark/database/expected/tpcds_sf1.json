@@ -1,0 +1,154 @@
+{
+  "database": "tpcds",
+  "scale_factor": 1,
+  "postgresql_version": "PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+  "tables": [
+    {
+      "table": "call_center",
+      "rows": 6,
+      "raw_sha256": "ec6c62283a79dbe23517ed288679e4e8eededacd2c69d130aa4fd4c19be1efe0",
+      "raw_bytes": 1891
+    },
+    {
+      "table": "catalog_page",
+      "rows": 11718,
+      "raw_sha256": "efabeb66d179bd4beffc9c35bdd8786ee3c826696b54cf435139807ae6252472",
+      "raw_bytes": 1631792
+    },
+    {
+      "table": "catalog_returns",
+      "rows": 144067,
+      "raw_sha256": "b68301f4651b658b5d4e719e5d1d7dd0101f879023a49b6c95e5f2e6a5202a6b",
+      "raw_bytes": 21378371
+    },
+    {
+      "table": "catalog_sales",
+      "rows": 1441548,
+      "raw_sha256": "ce5448ab0549dc4d2154b3479c86a7ba06a817d45222732e55dc301534cb6981",
+      "raw_bytes": 295910384
+    },
+    {
+      "table": "customer",
+      "rows": 100000,
+      "raw_sha256": "3f703e31425b37174a1b1d245969a9e7b8477901c2902b403a51fb89d9516a6b",
+      "raw_bytes": 13210282
+    },
+    {
+      "table": "customer_address",
+      "rows": 50000,
+      "raw_sha256": "4768d6769226bd5fbc246da7c362df159e6f5817d51e42c796501c1abf98dede",
+      "raw_bytes": 5502165
+    },
+    {
+      "table": "customer_demographics",
+      "rows": 1920800,
+      "raw_sha256": "8cbef8c4c6279289fd7417d19ff9ab920f951d1609e753cf8733f1f23de6d622",
+      "raw_bytes": 80660096
+    },
+    {
+      "table": "date_dim",
+      "rows": 73049,
+      "raw_sha256": "db3965f52a5d3128eb0859ab913cd53e12658389f88ae0353b189a0fd8d593b5",
+      "raw_bytes": 10317438
+    },
+    {
+      "table": "household_demographics",
+      "rows": 7200,
+      "raw_sha256": "c0c4f83c22fb7982abd78fcfcbdbba2919e6e0a1f628e7592532dac649afb6d2",
+      "raw_bytes": 151653
+    },
+    {
+      "table": "income_band",
+      "rows": 20,
+      "raw_sha256": "a337cf409fd50ea31298d706ba4c81d131c4de1c104f93f7700f5dc13b9e0b5f",
+      "raw_bytes": 328
+    },
+    {
+      "table": "inventory",
+      "rows": 11745000,
+      "raw_sha256": "242dea40e519345830486480017e4d5c4357ab8dfb278f2fbbc6520b42f43ae1",
+      "raw_bytes": 236420139
+    },
+    {
+      "table": "item",
+      "rows": 18000,
+      "raw_sha256": "1603598bc7338b677d87c423acb25b8056de14f94eb52cb8b844f2e45084d4f9",
+      "raw_bytes": 5051899
+    },
+    {
+      "table": "promotion",
+      "rows": 300,
+      "raw_sha256": "0bf498260ce8671d0af4a924aac2b2eac17be5a09d0cdee5900f9a00eae4fda8",
+      "raw_bytes": 37233
+    },
+    {
+      "table": "reason",
+      "rows": 35,
+      "raw_sha256": "478c0dd8b18cfc3bca4f4a27893b84821e64d6322bf93351de11b9e1021b6e9f",
+      "raw_bytes": 1339
+    },
+    {
+      "table": "ship_mode",
+      "rows": 20,
+      "raw_sha256": "c47fee0e93da3015945d980b0bb5407d22afaacc41e73e561896749eee43cdd5",
+      "raw_bytes": 1113
+    },
+    {
+      "table": "store",
+      "rows": 12,
+      "raw_sha256": "df14250f3545398fb7960be34404b6c173cf7c69be66928cc673b22271c959b8",
+      "raw_bytes": 3155
+    },
+    {
+      "table": "store_returns",
+      "rows": 287514,
+      "raw_sha256": "0f70747ca34cdd0ec7b61efae562d8d4ea71f97eaeb93acf07bd3224d42915c4",
+      "raw_bytes": 32710005
+    },
+    {
+      "table": "store_sales",
+      "rows": 2880404,
+      "raw_sha256": "10995a37886ce3e5c84c80d3a0dc1f297886be9ac1c4a5df9f1c3ac362a72929",
+      "raw_bytes": 388445409
+    },
+    {
+      "table": "time_dim",
+      "rows": 86400,
+      "raw_sha256": "190576a4cf641eb5b48f35b1874190f3c35a8813c834f88aee76a5fed9647c45",
+      "raw_bytes": 5107780
+    },
+    {
+      "table": "warehouse",
+      "rows": 5,
+      "raw_sha256": "2ecb3e03260f1f7d0b8118120b4e9a3748de34911ca0b2c4eeb49acd5a08940b",
+      "raw_bytes": 585
+    },
+    {
+      "table": "web_page",
+      "rows": 60,
+      "raw_sha256": "9b3fa89f2d6a0e497c2f1489962728d14aa7f88d9c131049999f69c7668bfed2",
+      "raw_bytes": 5776
+    },
+    {
+      "table": "web_returns",
+      "rows": 71763,
+      "raw_sha256": "be581a2c28f7f904e3b8176eb3b2acc1f3cdfdafaec906c366596894cef17d53",
+      "raw_bytes": 9806236
+    },
+    {
+      "table": "web_sales",
+      "rows": 719384,
+      "raw_sha256": "9a6a664ed8459884b0bfe649044f8cbe54aec5797e52f89505bbf8354d109a69",
+      "raw_bytes": 146877674
+    },
+    {
+      "table": "web_site",
+      "rows": 30,
+      "raw_sha256": "b8d1510db7e6fa4a4baee5cb1bafab398848e75a79897f0f6f6b7db36b7bc67c",
+      "raw_bytes": 8771
+    }
+  ],
+  "source_schema_policy_at_collection": "PostgreSQL prompt metadata; native TPC-DS DDL for tables absent from prompts; validated primary/foreign keys and exact prompt indexes",
+  "schema_policy": "Use the 2026-12-01 read-only catalog export and matching constraints file; original data hashes do not describe later schema migrations.",
+  "schema_manifest": "../schema_manifest.json"
+}

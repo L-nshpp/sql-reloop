@@ -1,0 +1,500 @@
+-- Exported read-only from PostgreSQL public system catalogs, 2026-12-01.
+-- Schema only; no database rows, owners, grants, or credentials.
+SET search_path = public, pg_catalog;
+
+CREATE TABLE "public"."call_center" (
+  "cc_call_center_sk" integer NOT NULL,
+  "cc_call_center_id" character(16) NOT NULL,
+  "cc_rec_start_date" date,
+  "cc_rec_end_date" date,
+  "cc_closed_date_sk" integer,
+  "cc_open_date_sk" integer,
+  "cc_name" character varying(50),
+  "cc_class" character varying(50),
+  "cc_employees" integer,
+  "cc_sq_ft" integer,
+  "cc_hours" character(20),
+  "cc_manager" character varying(40),
+  "cc_mkt_id" integer,
+  "cc_mkt_class" character(50),
+  "cc_mkt_desc" character varying(100),
+  "cc_market_manager" character varying(40),
+  "cc_division" integer,
+  "cc_division_name" character varying(50),
+  "cc_company" integer,
+  "cc_company_name" character(50),
+  "cc_street_number" character(10),
+  "cc_street_name" character varying(60),
+  "cc_street_type" character(15),
+  "cc_suite_number" character(10),
+  "cc_city" character varying(60),
+  "cc_county" character varying(30),
+  "cc_state" character(2),
+  "cc_zip" character(10),
+  "cc_country" character varying(20),
+  "cc_gmt_offset" numeric(5,2),
+  "cc_tax_percentage" numeric(5,2)
+);
+
+CREATE TABLE "public"."catalog_page" (
+  "cp_catalog_page_sk" integer NOT NULL,
+  "cp_catalog_page_id" character(16) NOT NULL,
+  "cp_start_date_sk" integer,
+  "cp_end_date_sk" integer,
+  "cp_department" character varying(50),
+  "cp_catalog_number" integer,
+  "cp_catalog_page_number" integer,
+  "cp_description" character varying(100),
+  "cp_type" character varying(100)
+);
+
+CREATE TABLE "public"."catalog_returns" (
+  "cr_returned_date_sk" integer,
+  "cr_returned_time_sk" integer,
+  "cr_item_sk" integer NOT NULL,
+  "cr_refunded_customer_sk" integer,
+  "cr_refunded_cdemo_sk" integer,
+  "cr_refunded_hdemo_sk" integer,
+  "cr_refunded_addr_sk" integer,
+  "cr_returning_customer_sk" integer,
+  "cr_returning_cdemo_sk" integer,
+  "cr_returning_hdemo_sk" integer,
+  "cr_returning_addr_sk" integer,
+  "cr_call_center_sk" integer,
+  "cr_catalog_page_sk" integer,
+  "cr_ship_mode_sk" integer,
+  "cr_warehouse_sk" integer,
+  "cr_reason_sk" integer,
+  "cr_order_number" integer NOT NULL,
+  "cr_return_quantity" integer,
+  "cr_return_amount" numeric(7,2),
+  "cr_return_tax" numeric(7,2),
+  "cr_return_amt_inc_tax" numeric(7,2),
+  "cr_fee" numeric(7,2),
+  "cr_return_ship_cost" numeric(7,2),
+  "cr_refunded_cash" numeric(7,2),
+  "cr_reversed_charge" numeric(7,2),
+  "cr_store_credit" numeric(7,2),
+  "cr_net_loss" numeric(7,2)
+);
+
+CREATE TABLE "public"."catalog_sales" (
+  "cs_sold_date_sk" integer,
+  "cs_sold_time_sk" integer,
+  "cs_ship_date_sk" integer,
+  "cs_bill_customer_sk" integer,
+  "cs_bill_cdemo_sk" integer,
+  "cs_bill_hdemo_sk" integer,
+  "cs_bill_addr_sk" integer,
+  "cs_ship_customer_sk" integer,
+  "cs_ship_cdemo_sk" integer,
+  "cs_ship_hdemo_sk" integer,
+  "cs_ship_addr_sk" integer,
+  "cs_call_center_sk" integer,
+  "cs_catalog_page_sk" integer,
+  "cs_ship_mode_sk" integer,
+  "cs_warehouse_sk" integer,
+  "cs_item_sk" integer NOT NULL,
+  "cs_promo_sk" integer,
+  "cs_order_number" integer NOT NULL,
+  "cs_quantity" integer,
+  "cs_wholesale_cost" numeric(7,2),
+  "cs_list_price" numeric(7,2),
+  "cs_sales_price" numeric(7,2),
+  "cs_ext_discount_amt" numeric(7,2),
+  "cs_ext_sales_price" numeric(7,2),
+  "cs_ext_wholesale_cost" numeric(7,2),
+  "cs_ext_list_price" numeric(7,2),
+  "cs_ext_tax" numeric(7,2),
+  "cs_coupon_amt" numeric(7,2),
+  "cs_ext_ship_cost" numeric(7,2),
+  "cs_net_paid" numeric(7,2),
+  "cs_net_paid_inc_tax" numeric(7,2),
+  "cs_net_paid_inc_ship" numeric(7,2),
+  "cs_net_paid_inc_ship_tax" numeric(7,2),
+  "cs_net_profit" numeric(7,2)
+);
+
+CREATE TABLE "public"."customer" (
+  "c_customer_sk" integer NOT NULL,
+  "c_customer_id" character(16) NOT NULL,
+  "c_current_cdemo_sk" integer,
+  "c_current_hdemo_sk" integer,
+  "c_current_addr_sk" integer,
+  "c_first_shipto_date_sk" integer,
+  "c_first_sales_date_sk" integer,
+  "c_salutation" character(10),
+  "c_first_name" character(20),
+  "c_last_name" character(30),
+  "c_preferred_cust_flag" character(1),
+  "c_birth_day" integer,
+  "c_birth_month" integer,
+  "c_birth_year" integer,
+  "c_birth_country" character varying(20),
+  "c_login" character(13),
+  "c_email_address" character(50),
+  "c_last_review_date_sk" integer
+);
+
+CREATE TABLE "public"."customer_address" (
+  "ca_address_sk" integer NOT NULL,
+  "ca_address_id" character(16) NOT NULL,
+  "ca_street_number" character(10),
+  "ca_street_name" character varying(60),
+  "ca_street_type" character(15),
+  "ca_suite_number" character(10),
+  "ca_city" character varying(60),
+  "ca_county" character varying(30),
+  "ca_state" character(2),
+  "ca_zip" character(10),
+  "ca_country" character varying(20),
+  "ca_gmt_offset" numeric(5,2),
+  "ca_location_type" character(20)
+);
+
+CREATE TABLE "public"."customer_demographics" (
+  "cd_demo_sk" integer NOT NULL,
+  "cd_gender" character(1),
+  "cd_marital_status" character(1),
+  "cd_education_status" character(20),
+  "cd_purchase_estimate" integer,
+  "cd_credit_rating" character(10),
+  "cd_dep_count" integer,
+  "cd_dep_employed_count" integer,
+  "cd_dep_college_count" integer
+);
+
+CREATE TABLE "public"."date_dim" (
+  "d_date_sk" integer NOT NULL,
+  "d_date_id" character(16) NOT NULL,
+  "d_date" date,
+  "d_month_seq" integer,
+  "d_week_seq" integer,
+  "d_quarter_seq" integer,
+  "d_year" integer,
+  "d_dow" integer,
+  "d_moy" integer,
+  "d_dom" integer,
+  "d_qoy" integer,
+  "d_fy_year" integer,
+  "d_fy_quarter_seq" integer,
+  "d_fy_week_seq" integer,
+  "d_day_name" character(9),
+  "d_quarter_name" character(6),
+  "d_holiday" character(1),
+  "d_weekend" character(1),
+  "d_following_holiday" character(1),
+  "d_first_dom" integer,
+  "d_last_dom" integer,
+  "d_same_day_ly" integer,
+  "d_same_day_lq" integer,
+  "d_current_day" character(1),
+  "d_current_week" character(1),
+  "d_current_month" character(1),
+  "d_current_quarter" character(1),
+  "d_current_year" character(1)
+);
+
+CREATE TABLE "public"."household_demographics" (
+  "hd_demo_sk" integer NOT NULL,
+  "hd_income_band_sk" integer,
+  "hd_buy_potential" character(15),
+  "hd_dep_count" integer,
+  "hd_vehicle_count" integer
+);
+
+CREATE TABLE "public"."income_band" (
+  "ib_income_band_sk" integer NOT NULL,
+  "ib_lower_bound" integer,
+  "ib_upper_bound" integer
+);
+
+CREATE TABLE "public"."inventory" (
+  "inv_date_sk" integer NOT NULL,
+  "inv_item_sk" integer NOT NULL,
+  "inv_warehouse_sk" integer NOT NULL,
+  "inv_quantity_on_hand" integer
+);
+
+CREATE TABLE "public"."item" (
+  "i_item_sk" integer NOT NULL,
+  "i_item_id" character(16) NOT NULL,
+  "i_rec_start_date" date,
+  "i_rec_end_date" date,
+  "i_item_desc" character varying(200),
+  "i_current_price" numeric(7,2),
+  "i_wholesale_cost" numeric(7,2),
+  "i_brand_id" integer,
+  "i_brand" character(50),
+  "i_class_id" integer,
+  "i_class" character(50),
+  "i_category_id" integer,
+  "i_category" character(50),
+  "i_manufact_id" integer,
+  "i_manufact" character(50),
+  "i_size" character(20),
+  "i_formulation" character(20),
+  "i_color" character(20),
+  "i_units" character(10),
+  "i_container" character(10),
+  "i_manager_id" integer,
+  "i_product_name" character(50)
+);
+
+CREATE TABLE "public"."promotion" (
+  "p_promo_sk" integer NOT NULL,
+  "p_promo_id" character(16) NOT NULL,
+  "p_start_date_sk" integer,
+  "p_end_date_sk" integer,
+  "p_item_sk" integer,
+  "p_cost" numeric(15,2),
+  "p_response_target" integer,
+  "p_promo_name" character(50),
+  "p_channel_dmail" character(1),
+  "p_channel_email" character(1),
+  "p_channel_catalog" character(1),
+  "p_channel_tv" character(1),
+  "p_channel_radio" character(1),
+  "p_channel_press" character(1),
+  "p_channel_event" character(1),
+  "p_channel_demo" character(1),
+  "p_channel_details" character varying(100),
+  "p_purpose" character(15),
+  "p_discount_active" character(1)
+);
+
+CREATE TABLE "public"."reason" (
+  "r_reason_sk" integer NOT NULL,
+  "r_reason_id" character(16) NOT NULL,
+  "r_reason_desc" character(100)
+);
+
+CREATE TABLE "public"."ship_mode" (
+  "sm_ship_mode_sk" integer NOT NULL,
+  "sm_ship_mode_id" character(16) NOT NULL,
+  "sm_type" character(30),
+  "sm_code" character(10),
+  "sm_carrier" character(20),
+  "sm_contract" character(20)
+);
+
+CREATE TABLE "public"."store" (
+  "s_store_sk" integer NOT NULL,
+  "s_store_id" character(16) NOT NULL,
+  "s_rec_start_date" date,
+  "s_rec_end_date" date,
+  "s_closed_date_sk" integer,
+  "s_store_name" character varying(50),
+  "s_number_employees" integer,
+  "s_floor_space" integer,
+  "s_hours" character(20),
+  "s_manager" character varying(40),
+  "s_market_id" integer,
+  "s_geography_class" character varying(100),
+  "s_market_desc" character varying(100),
+  "s_market_manager" character varying(40),
+  "s_division_id" integer,
+  "s_division_name" character varying(50),
+  "s_company_id" integer,
+  "s_company_name" character varying(50),
+  "s_street_number" character varying(10),
+  "s_street_name" character varying(60),
+  "s_street_type" character(15),
+  "s_suite_number" character(10),
+  "s_city" character varying(60),
+  "s_county" character varying(30),
+  "s_state" character(2),
+  "s_zip" character(10),
+  "s_country" character varying(20),
+  "s_gmt_offset" numeric(5,2),
+  "s_tax_precentage" numeric(5,2)
+);
+
+CREATE TABLE "public"."store_returns" (
+  "sr_returned_date_sk" integer,
+  "sr_return_time_sk" integer,
+  "sr_item_sk" integer NOT NULL,
+  "sr_customer_sk" integer,
+  "sr_cdemo_sk" integer,
+  "sr_hdemo_sk" integer,
+  "sr_addr_sk" integer,
+  "sr_store_sk" integer,
+  "sr_reason_sk" integer,
+  "sr_ticket_number" integer NOT NULL,
+  "sr_return_quantity" integer,
+  "sr_return_amt" numeric(7,2),
+  "sr_return_tax" numeric(7,2),
+  "sr_return_amt_inc_tax" numeric(7,2),
+  "sr_fee" numeric(7,2),
+  "sr_return_ship_cost" numeric(7,2),
+  "sr_refunded_cash" numeric(7,2),
+  "sr_reversed_charge" numeric(7,2),
+  "sr_store_credit" numeric(7,2),
+  "sr_net_loss" numeric(7,2)
+);
+
+CREATE TABLE "public"."store_sales" (
+  "ss_sold_date_sk" integer,
+  "ss_sold_time_sk" integer,
+  "ss_item_sk" integer NOT NULL,
+  "ss_customer_sk" integer,
+  "ss_cdemo_sk" integer,
+  "ss_hdemo_sk" integer,
+  "ss_addr_sk" integer,
+  "ss_store_sk" integer,
+  "ss_promo_sk" integer,
+  "ss_ticket_number" integer NOT NULL,
+  "ss_quantity" integer,
+  "ss_wholesale_cost" numeric(7,2),
+  "ss_list_price" numeric(7,2),
+  "ss_sales_price" numeric(7,2),
+  "ss_ext_discount_amt" numeric(7,2),
+  "ss_ext_sales_price" numeric(7,2),
+  "ss_ext_wholesale_cost" numeric(7,2),
+  "ss_ext_list_price" numeric(7,2),
+  "ss_ext_tax" numeric(7,2),
+  "ss_coupon_amt" numeric(7,2),
+  "ss_net_paid" numeric(7,2),
+  "ss_net_paid_inc_tax" numeric(7,2),
+  "ss_net_profit" numeric(7,2)
+);
+
+CREATE TABLE "public"."time_dim" (
+  "t_time_sk" integer NOT NULL,
+  "t_time_id" character(16) NOT NULL,
+  "t_time" integer,
+  "t_hour" integer,
+  "t_minute" integer,
+  "t_second" integer,
+  "t_am_pm" character(2),
+  "t_shift" character(20),
+  "t_sub_shift" character(20),
+  "t_meal_time" character(20)
+);
+
+CREATE TABLE "public"."warehouse" (
+  "w_warehouse_sk" integer NOT NULL,
+  "w_warehouse_id" character(16) NOT NULL,
+  "w_warehouse_name" character varying(20),
+  "w_warehouse_sq_ft" integer,
+  "w_street_number" character(10),
+  "w_street_name" character varying(60),
+  "w_street_type" character(15),
+  "w_suite_number" character(10),
+  "w_city" character varying(60),
+  "w_county" character varying(30),
+  "w_state" character(2),
+  "w_zip" character(10),
+  "w_country" character varying(20),
+  "w_gmt_offset" numeric(5,2)
+);
+
+CREATE TABLE "public"."web_page" (
+  "wp_web_page_sk" integer NOT NULL,
+  "wp_web_page_id" character(16) NOT NULL,
+  "wp_rec_start_date" date,
+  "wp_rec_end_date" date,
+  "wp_creation_date_sk" integer,
+  "wp_access_date_sk" integer,
+  "wp_autogen_flag" character(1),
+  "wp_customer_sk" integer,
+  "wp_url" character varying(100),
+  "wp_type" character(50),
+  "wp_char_count" integer,
+  "wp_link_count" integer,
+  "wp_image_count" integer,
+  "wp_max_ad_count" integer
+);
+
+CREATE TABLE "public"."web_returns" (
+  "wr_returned_date_sk" integer,
+  "wr_returned_time_sk" integer,
+  "wr_item_sk" integer NOT NULL,
+  "wr_refunded_customer_sk" integer,
+  "wr_refunded_cdemo_sk" integer,
+  "wr_refunded_hdemo_sk" integer,
+  "wr_refunded_addr_sk" integer,
+  "wr_returning_customer_sk" integer,
+  "wr_returning_cdemo_sk" integer,
+  "wr_returning_hdemo_sk" integer,
+  "wr_returning_addr_sk" integer,
+  "wr_web_page_sk" integer,
+  "wr_reason_sk" integer,
+  "wr_order_number" integer NOT NULL,
+  "wr_return_quantity" integer,
+  "wr_return_amt" numeric(7,2),
+  "wr_return_tax" numeric(7,2),
+  "wr_return_amt_inc_tax" numeric(7,2),
+  "wr_fee" numeric(7,2),
+  "wr_return_ship_cost" numeric(7,2),
+  "wr_refunded_cash" numeric(7,2),
+  "wr_reversed_charge" numeric(7,2),
+  "wr_account_credit" numeric(7,2),
+  "wr_net_loss" numeric(7,2)
+);
+
+CREATE TABLE "public"."web_sales" (
+  "ws_sold_date_sk" integer,
+  "ws_sold_time_sk" integer,
+  "ws_ship_date_sk" integer,
+  "ws_item_sk" integer NOT NULL,
+  "ws_bill_customer_sk" integer,
+  "ws_bill_cdemo_sk" integer,
+  "ws_bill_hdemo_sk" integer,
+  "ws_bill_addr_sk" integer,
+  "ws_ship_customer_sk" integer,
+  "ws_ship_cdemo_sk" integer,
+  "ws_ship_hdemo_sk" integer,
+  "ws_ship_addr_sk" integer,
+  "ws_web_page_sk" integer,
+  "ws_web_site_sk" integer,
+  "ws_ship_mode_sk" integer,
+  "ws_warehouse_sk" integer,
+  "ws_promo_sk" integer,
+  "ws_order_number" integer NOT NULL,
+  "ws_quantity" integer,
+  "ws_wholesale_cost" numeric(7,2),
+  "ws_list_price" numeric(7,2),
+  "ws_sales_price" numeric(7,2),
+  "ws_ext_discount_amt" numeric(7,2),
+  "ws_ext_sales_price" numeric(7,2),
+  "ws_ext_wholesale_cost" numeric(7,2),
+  "ws_ext_list_price" numeric(7,2),
+  "ws_ext_tax" numeric(7,2),
+  "ws_coupon_amt" numeric(7,2),
+  "ws_ext_ship_cost" numeric(7,2),
+  "ws_net_paid" numeric(7,2),
+  "ws_net_paid_inc_tax" numeric(7,2),
+  "ws_net_paid_inc_ship" numeric(7,2),
+  "ws_net_paid_inc_ship_tax" numeric(7,2),
+  "ws_net_profit" numeric(7,2)
+);
+
+CREATE TABLE "public"."web_site" (
+  "web_site_sk" integer NOT NULL,
+  "web_site_id" character(16) NOT NULL,
+  "web_rec_start_date" date,
+  "web_rec_end_date" date,
+  "web_name" character varying(50),
+  "web_open_date_sk" integer,
+  "web_close_date_sk" integer,
+  "web_class" character varying(50),
+  "web_manager" character varying(40),
+  "web_mkt_id" integer,
+  "web_mkt_class" character varying(50),
+  "web_mkt_desc" character varying(100),
+  "web_market_manager" character varying(40),
+  "web_company_id" integer,
+  "web_company_name" character(50),
+  "web_street_number" character(10),
+  "web_street_name" character varying(60),
+  "web_street_type" character(15),
+  "web_suite_number" character(10),
+  "web_city" character varying(60),
+  "web_county" character varying(30),
+  "web_state" character(2),
+  "web_zip" character(10),
+  "web_country" character varying(20),
+  "web_gmt_offset" numeric(5,2),
+  "web_tax_percentage" numeric(5,2)
+);

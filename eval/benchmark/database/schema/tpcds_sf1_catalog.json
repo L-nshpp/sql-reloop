@@ -1,0 +1,3944 @@
+{
+  "call_center": {
+    "columns": [
+      {
+        "name": "cc_call_center_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "cc_call_center_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "cc_rec_start_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_rec_end_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_closed_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_open_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_name",
+        "type": "character varying(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_class",
+        "type": "character varying(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_employees",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_sq_ft",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_hours",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_manager",
+        "type": "character varying(40)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_mkt_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_mkt_class",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_mkt_desc",
+        "type": "character varying(100)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_market_manager",
+        "type": "character varying(40)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_division",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_division_name",
+        "type": "character varying(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_company",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_company_name",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_street_number",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_street_name",
+        "type": "character varying(60)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_street_type",
+        "type": "character(15)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_suite_number",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_city",
+        "type": "character varying(60)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_county",
+        "type": "character varying(30)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_state",
+        "type": "character(2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_zip",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_country",
+        "type": "character varying(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_gmt_offset",
+        "type": "numeric(5,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cc_tax_percentage",
+        "type": "numeric(5,2)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "call_center_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (cc_call_center_sk)"
+      },
+      {
+        "name": "cc_d1",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cc_closed_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "cc_d2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cc_open_date_sk) REFERENCES date_dim(d_date_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "call_center_pkey",
+        "definition": "CREATE UNIQUE INDEX call_center_pkey ON public.call_center USING btree (cc_call_center_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "catalog_page": {
+    "columns": [
+      {
+        "name": "cp_catalog_page_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "cp_catalog_page_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "cp_start_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cp_end_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cp_department",
+        "type": "character varying(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cp_catalog_number",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cp_catalog_page_number",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cp_description",
+        "type": "character varying(100)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cp_type",
+        "type": "character varying(100)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "catalog_page_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (cp_catalog_page_sk)"
+      },
+      {
+        "name": "cp_d1",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cp_end_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "cp_d2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cp_start_date_sk) REFERENCES date_dim(d_date_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "catalog_page_pkey",
+        "definition": "CREATE UNIQUE INDEX catalog_page_pkey ON public.catalog_page USING btree (cp_catalog_page_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "catalog_returns": {
+    "columns": [
+      {
+        "name": "cr_returned_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_returned_time_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_item_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "cr_refunded_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_refunded_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_refunded_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_refunded_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_returning_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_returning_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_returning_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_returning_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_call_center_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_catalog_page_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_ship_mode_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_warehouse_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_reason_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_order_number",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "cr_return_quantity",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_return_amount",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_return_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_return_amt_inc_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_fee",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_return_ship_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_refunded_cash",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_reversed_charge",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_store_credit",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cr_net_loss",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "catalog_returns_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (cr_item_sk, cr_order_number)"
+      },
+      {
+        "name": "cr_a1",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_refunded_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "cr_a2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_returning_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "cr_c1",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_refunded_customer_sk) REFERENCES customer(c_customer_sk)"
+      },
+      {
+        "name": "cr_c2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_returning_customer_sk) REFERENCES customer(c_customer_sk)"
+      },
+      {
+        "name": "cr_cc",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_call_center_sk) REFERENCES call_center(cc_call_center_sk)"
+      },
+      {
+        "name": "cr_cd1",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_refunded_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "cr_cd2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_returning_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "cr_cp",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_catalog_page_sk) REFERENCES catalog_page(cp_catalog_page_sk)"
+      },
+      {
+        "name": "cr_d1",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_returned_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "cr_hd1",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_refunded_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      },
+      {
+        "name": "cr_hd2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_returning_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      },
+      {
+        "name": "cr_i",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_item_sk) REFERENCES item(i_item_sk)"
+      },
+      {
+        "name": "cr_r",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_reason_sk) REFERENCES reason(r_reason_sk)"
+      },
+      {
+        "name": "cr_sm",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_ship_mode_sk) REFERENCES ship_mode(sm_ship_mode_sk)"
+      },
+      {
+        "name": "cr_t",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_returned_time_sk) REFERENCES time_dim(t_time_sk)"
+      },
+      {
+        "name": "cr_w2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cr_warehouse_sk) REFERENCES warehouse(w_warehouse_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "catalog_returns_pkey",
+        "definition": "CREATE UNIQUE INDEX catalog_returns_pkey ON public.catalog_returns USING btree (cr_item_sk, cr_order_number)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "catalog_sales": {
+    "columns": [
+      {
+        "name": "cs_sold_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_sold_time_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ship_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_bill_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_bill_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_bill_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_bill_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ship_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ship_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ship_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ship_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_call_center_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_catalog_page_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ship_mode_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_warehouse_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_item_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "cs_promo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_order_number",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "cs_quantity",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_wholesale_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_list_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_sales_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ext_discount_amt",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ext_sales_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ext_wholesale_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ext_list_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ext_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_coupon_amt",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_ext_ship_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_net_paid",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_net_paid_inc_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_net_paid_inc_ship",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_net_paid_inc_ship_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cs_net_profit",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "catalog_sales_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (cs_item_sk, cs_order_number)"
+      },
+      {
+        "name": "cs_b_a",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_bill_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "cs_b_c",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_bill_customer_sk) REFERENCES customer(c_customer_sk)"
+      },
+      {
+        "name": "cs_b_cd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_bill_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "cs_b_hd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_bill_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      },
+      {
+        "name": "cs_cc",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_call_center_sk) REFERENCES call_center(cc_call_center_sk)"
+      },
+      {
+        "name": "cs_cp",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_catalog_page_sk) REFERENCES catalog_page(cp_catalog_page_sk)"
+      },
+      {
+        "name": "cs_d1",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_ship_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "cs_d2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_sold_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "cs_i",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_item_sk) REFERENCES item(i_item_sk)"
+      },
+      {
+        "name": "cs_p",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_promo_sk) REFERENCES promotion(p_promo_sk)"
+      },
+      {
+        "name": "cs_s_a",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_ship_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "cs_s_c",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_ship_customer_sk) REFERENCES customer(c_customer_sk)"
+      },
+      {
+        "name": "cs_s_cd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_ship_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "cs_s_hd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_ship_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      },
+      {
+        "name": "cs_sm",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_ship_mode_sk) REFERENCES ship_mode(sm_ship_mode_sk)"
+      },
+      {
+        "name": "cs_t",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_sold_time_sk) REFERENCES time_dim(t_time_sk)"
+      },
+      {
+        "name": "cs_w",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (cs_warehouse_sk) REFERENCES warehouse(w_warehouse_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "catalog_sales_pkey",
+        "definition": "CREATE UNIQUE INDEX catalog_sales_pkey ON public.catalog_sales USING btree (cs_item_sk, cs_order_number)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "customer": {
+    "columns": [
+      {
+        "name": "c_customer_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "c_customer_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "c_current_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_current_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_current_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_first_shipto_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_first_sales_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_salutation",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_first_name",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_last_name",
+        "type": "character(30)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_preferred_cust_flag",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_birth_day",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_birth_month",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_birth_year",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_birth_country",
+        "type": "character varying(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_login",
+        "type": "character(13)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_email_address",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "c_last_review_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "customer_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (c_customer_sk)"
+      },
+      {
+        "name": "c_a",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (c_current_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "c_cd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (c_current_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "c_fsd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (c_first_sales_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "c_fsd2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (c_first_shipto_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "c_hd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (c_current_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "customer_pkey",
+        "definition": "CREATE UNIQUE INDEX customer_pkey ON public.customer USING btree (c_customer_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "customer_address": {
+    "columns": [
+      {
+        "name": "ca_address_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "ca_address_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "ca_street_number",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ca_street_name",
+        "type": "character varying(60)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ca_street_type",
+        "type": "character(15)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ca_suite_number",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ca_city",
+        "type": "character varying(60)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ca_county",
+        "type": "character varying(30)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ca_state",
+        "type": "character(2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ca_zip",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ca_country",
+        "type": "character varying(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ca_gmt_offset",
+        "type": "numeric(5,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ca_location_type",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "customer_address_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (ca_address_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "customer_address_pkey",
+        "definition": "CREATE UNIQUE INDEX customer_address_pkey ON public.customer_address USING btree (ca_address_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "customer_demographics": {
+    "columns": [
+      {
+        "name": "cd_demo_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "cd_gender",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cd_marital_status",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cd_education_status",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cd_purchase_estimate",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cd_credit_rating",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cd_dep_count",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cd_dep_employed_count",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "cd_dep_college_count",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "customer_demographics_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (cd_demo_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "customer_demographics_pkey",
+        "definition": "CREATE UNIQUE INDEX customer_demographics_pkey ON public.customer_demographics USING btree (cd_demo_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "date_dim": {
+    "columns": [
+      {
+        "name": "d_date_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "d_date_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "d_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_month_seq",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_week_seq",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_quarter_seq",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_year",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_dow",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_moy",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_dom",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_qoy",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_fy_year",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_fy_quarter_seq",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_fy_week_seq",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_day_name",
+        "type": "character(9)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_quarter_name",
+        "type": "character(6)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_holiday",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_weekend",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_following_holiday",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_first_dom",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_last_dom",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_same_day_ly",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_same_day_lq",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_current_day",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_current_week",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_current_month",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_current_quarter",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "d_current_year",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "date_dim_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (d_date_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "date_dim_pkey",
+        "definition": "CREATE UNIQUE INDEX date_dim_pkey ON public.date_dim USING btree (d_date_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "household_demographics": {
+    "columns": [
+      {
+        "name": "hd_demo_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "hd_income_band_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "hd_buy_potential",
+        "type": "character(15)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "hd_dep_count",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "hd_vehicle_count",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "household_demographics_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (hd_demo_sk)"
+      },
+      {
+        "name": "hd_ib",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (hd_income_band_sk) REFERENCES income_band(ib_income_band_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "household_demographics_pkey",
+        "definition": "CREATE UNIQUE INDEX household_demographics_pkey ON public.household_demographics USING btree (hd_demo_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "income_band": {
+    "columns": [
+      {
+        "name": "ib_income_band_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "ib_lower_bound",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ib_upper_bound",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "income_band_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (ib_income_band_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "income_band_pkey",
+        "definition": "CREATE UNIQUE INDEX income_band_pkey ON public.income_band USING btree (ib_income_band_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "inventory": {
+    "columns": [
+      {
+        "name": "inv_date_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "inv_item_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "inv_warehouse_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "inv_quantity_on_hand",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "inventory_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (inv_date_sk, inv_item_sk, inv_warehouse_sk)"
+      },
+      {
+        "name": "inv_d",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (inv_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "inv_i",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (inv_item_sk) REFERENCES item(i_item_sk)"
+      },
+      {
+        "name": "inv_w",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (inv_warehouse_sk) REFERENCES warehouse(w_warehouse_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "inventory_pkey",
+        "definition": "CREATE UNIQUE INDEX inventory_pkey ON public.inventory USING btree (inv_date_sk, inv_item_sk, inv_warehouse_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "item": {
+    "columns": [
+      {
+        "name": "i_item_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "i_item_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "i_rec_start_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_rec_end_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_item_desc",
+        "type": "character varying(200)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_current_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_wholesale_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_brand_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_brand",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_class_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_class",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_category_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_category",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_manufact_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_manufact",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_size",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_formulation",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_color",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_units",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_container",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_manager_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "i_product_name",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "item_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (i_item_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "item_pkey",
+        "definition": "CREATE UNIQUE INDEX item_pkey ON public.item USING btree (i_item_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "promotion": {
+    "columns": [
+      {
+        "name": "p_promo_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "p_promo_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "p_start_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_end_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_item_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_cost",
+        "type": "numeric(15,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_response_target",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_promo_name",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_channel_dmail",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_channel_email",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_channel_catalog",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_channel_tv",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_channel_radio",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_channel_press",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_channel_event",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_channel_demo",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_channel_details",
+        "type": "character varying(100)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_purpose",
+        "type": "character(15)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "p_discount_active",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "promotion_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (p_promo_sk)"
+      },
+      {
+        "name": "p_end_date",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (p_end_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "p_i",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (p_item_sk) REFERENCES item(i_item_sk)"
+      },
+      {
+        "name": "p_start_date",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (p_start_date_sk) REFERENCES date_dim(d_date_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "promotion_pkey",
+        "definition": "CREATE UNIQUE INDEX promotion_pkey ON public.promotion USING btree (p_promo_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "reason": {
+    "columns": [
+      {
+        "name": "r_reason_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "r_reason_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "r_reason_desc",
+        "type": "character(100)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "reason_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (r_reason_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "reason_pkey",
+        "definition": "CREATE UNIQUE INDEX reason_pkey ON public.reason USING btree (r_reason_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "ship_mode": {
+    "columns": [
+      {
+        "name": "sm_ship_mode_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "sm_ship_mode_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "sm_type",
+        "type": "character(30)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sm_code",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sm_carrier",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sm_contract",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "ship_mode_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (sm_ship_mode_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "ship_mode_pkey",
+        "definition": "CREATE UNIQUE INDEX ship_mode_pkey ON public.ship_mode USING btree (sm_ship_mode_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "store": {
+    "columns": [
+      {
+        "name": "s_store_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "s_store_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "s_rec_start_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_rec_end_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_closed_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_store_name",
+        "type": "character varying(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_number_employees",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_floor_space",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_hours",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_manager",
+        "type": "character varying(40)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_market_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_geography_class",
+        "type": "character varying(100)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_market_desc",
+        "type": "character varying(100)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_market_manager",
+        "type": "character varying(40)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_division_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_division_name",
+        "type": "character varying(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_company_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_company_name",
+        "type": "character varying(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_street_number",
+        "type": "character varying(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_street_name",
+        "type": "character varying(60)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_street_type",
+        "type": "character(15)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_suite_number",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_city",
+        "type": "character varying(60)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_county",
+        "type": "character varying(30)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_state",
+        "type": "character(2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_zip",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_country",
+        "type": "character varying(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_gmt_offset",
+        "type": "numeric(5,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "s_tax_precentage",
+        "type": "numeric(5,2)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "store_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (s_store_sk)"
+      },
+      {
+        "name": "s_close_date",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (s_closed_date_sk) REFERENCES date_dim(d_date_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "store_pkey",
+        "definition": "CREATE UNIQUE INDEX store_pkey ON public.store USING btree (s_store_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "store_returns": {
+    "columns": [
+      {
+        "name": "sr_returned_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_return_time_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_item_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "sr_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_store_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_reason_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_ticket_number",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "sr_return_quantity",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_return_amt",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_return_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_return_amt_inc_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_fee",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_return_ship_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_refunded_cash",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_reversed_charge",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_store_credit",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "sr_net_loss",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "store_returns_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (sr_item_sk, sr_ticket_number)"
+      },
+      {
+        "name": "sr_a",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (sr_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "sr_c",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (sr_customer_sk) REFERENCES customer(c_customer_sk)"
+      },
+      {
+        "name": "sr_cd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (sr_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "sr_hd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (sr_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      },
+      {
+        "name": "sr_i",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (sr_item_sk) REFERENCES item(i_item_sk)"
+      },
+      {
+        "name": "sr_r",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (sr_reason_sk) REFERENCES reason(r_reason_sk)"
+      },
+      {
+        "name": "sr_ret_d",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (sr_returned_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "sr_s",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (sr_store_sk) REFERENCES store(s_store_sk)"
+      },
+      {
+        "name": "sr_t",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (sr_return_time_sk) REFERENCES time_dim(t_time_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "store_returns_pkey",
+        "definition": "CREATE UNIQUE INDEX store_returns_pkey ON public.store_returns USING btree (sr_item_sk, sr_ticket_number)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "store_sales": {
+    "columns": [
+      {
+        "name": "ss_sold_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_sold_time_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_item_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "ss_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_store_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_promo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_ticket_number",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "ss_quantity",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_wholesale_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_list_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_sales_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_ext_discount_amt",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_ext_sales_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_ext_wholesale_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_ext_list_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_ext_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_coupon_amt",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_net_paid",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_net_paid_inc_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ss_net_profit",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "store_sales_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (ss_item_sk, ss_ticket_number)"
+      },
+      {
+        "name": "ss_a",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ss_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "ss_c",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ss_customer_sk) REFERENCES customer(c_customer_sk)"
+      },
+      {
+        "name": "ss_cd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ss_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "ss_d",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ss_sold_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "ss_hd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ss_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      },
+      {
+        "name": "ss_i",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ss_item_sk) REFERENCES item(i_item_sk)"
+      },
+      {
+        "name": "ss_p",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ss_promo_sk) REFERENCES promotion(p_promo_sk)"
+      },
+      {
+        "name": "ss_s",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ss_store_sk) REFERENCES store(s_store_sk)"
+      },
+      {
+        "name": "ss_t",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ss_sold_time_sk) REFERENCES time_dim(t_time_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "store_sales_pkey",
+        "definition": "CREATE UNIQUE INDEX store_sales_pkey ON public.store_sales USING btree (ss_item_sk, ss_ticket_number)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "time_dim": {
+    "columns": [
+      {
+        "name": "t_time_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "t_time_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "t_time",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "t_hour",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "t_minute",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "t_second",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "t_am_pm",
+        "type": "character(2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "t_shift",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "t_sub_shift",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "t_meal_time",
+        "type": "character(20)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "time_dim_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (t_time_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "time_dim_pkey",
+        "definition": "CREATE UNIQUE INDEX time_dim_pkey ON public.time_dim USING btree (t_time_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "warehouse": {
+    "columns": [
+      {
+        "name": "w_warehouse_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "w_warehouse_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "w_warehouse_name",
+        "type": "character varying(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_warehouse_sq_ft",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_street_number",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_street_name",
+        "type": "character varying(60)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_street_type",
+        "type": "character(15)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_suite_number",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_city",
+        "type": "character varying(60)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_county",
+        "type": "character varying(30)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_state",
+        "type": "character(2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_zip",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_country",
+        "type": "character varying(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "w_gmt_offset",
+        "type": "numeric(5,2)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "warehouse_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (w_warehouse_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "warehouse_pkey",
+        "definition": "CREATE UNIQUE INDEX warehouse_pkey ON public.warehouse USING btree (w_warehouse_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "web_page": {
+    "columns": [
+      {
+        "name": "wp_web_page_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "wp_web_page_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "wp_rec_start_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_rec_end_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_creation_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_access_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_autogen_flag",
+        "type": "character(1)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_url",
+        "type": "character varying(100)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_type",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_char_count",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_link_count",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_image_count",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wp_max_ad_count",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "web_page_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (wp_web_page_sk)"
+      },
+      {
+        "name": "wp_ad",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wp_access_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "wp_cd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wp_creation_date_sk) REFERENCES date_dim(d_date_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "web_page_pkey",
+        "definition": "CREATE UNIQUE INDEX web_page_pkey ON public.web_page USING btree (wp_web_page_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "web_returns": {
+    "columns": [
+      {
+        "name": "wr_returned_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_returned_time_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_item_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "wr_refunded_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_refunded_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_refunded_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_refunded_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_returning_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_returning_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_returning_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_returning_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_web_page_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_reason_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_order_number",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "wr_return_quantity",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_return_amt",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_return_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_return_amt_inc_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_fee",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_return_ship_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_refunded_cash",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_reversed_charge",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_account_credit",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "wr_net_loss",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "web_returns_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (wr_item_sk, wr_order_number)"
+      },
+      {
+        "name": "wr_i",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_item_sk) REFERENCES item(i_item_sk)"
+      },
+      {
+        "name": "wr_r",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_reason_sk) REFERENCES reason(r_reason_sk)"
+      },
+      {
+        "name": "wr_ref_a",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_refunded_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "wr_ref_c",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_refunded_customer_sk) REFERENCES customer(c_customer_sk)"
+      },
+      {
+        "name": "wr_ref_cd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_refunded_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "wr_ref_hd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_refunded_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      },
+      {
+        "name": "wr_ret_a",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_returning_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "wr_ret_c",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_returning_customer_sk) REFERENCES customer(c_customer_sk)"
+      },
+      {
+        "name": "wr_ret_cd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_returning_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "wr_ret_d",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_returned_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "wr_ret_hd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_returning_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      },
+      {
+        "name": "wr_ret_t",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_returned_time_sk) REFERENCES time_dim(t_time_sk)"
+      },
+      {
+        "name": "wr_wp",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (wr_web_page_sk) REFERENCES web_page(wp_web_page_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "web_returns_pkey",
+        "definition": "CREATE UNIQUE INDEX web_returns_pkey ON public.web_returns USING btree (wr_item_sk, wr_order_number)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "web_sales": {
+    "columns": [
+      {
+        "name": "ws_sold_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_sold_time_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ship_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_item_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "ws_bill_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_bill_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_bill_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_bill_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ship_customer_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ship_cdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ship_hdemo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ship_addr_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_web_page_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_web_site_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ship_mode_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_warehouse_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_promo_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_order_number",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "ws_quantity",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_wholesale_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_list_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_sales_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ext_discount_amt",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ext_sales_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ext_wholesale_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ext_list_price",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ext_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_coupon_amt",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_ext_ship_cost",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_net_paid",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_net_paid_inc_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_net_paid_inc_ship",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_net_paid_inc_ship_tax",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "ws_net_profit",
+        "type": "numeric(7,2)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "web_sales_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (ws_item_sk, ws_order_number)"
+      },
+      {
+        "name": "ws_b_a",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_bill_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "ws_b_c",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_bill_customer_sk) REFERENCES customer(c_customer_sk)"
+      },
+      {
+        "name": "ws_b_cd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_bill_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "ws_b_hd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_bill_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      },
+      {
+        "name": "ws_d2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_sold_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "ws_i",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_item_sk) REFERENCES item(i_item_sk)"
+      },
+      {
+        "name": "ws_p",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_promo_sk) REFERENCES promotion(p_promo_sk)"
+      },
+      {
+        "name": "ws_s_a",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_ship_addr_sk) REFERENCES customer_address(ca_address_sk)"
+      },
+      {
+        "name": "ws_s_c",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_ship_customer_sk) REFERENCES customer(c_customer_sk)"
+      },
+      {
+        "name": "ws_s_cd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_ship_cdemo_sk) REFERENCES customer_demographics(cd_demo_sk)"
+      },
+      {
+        "name": "ws_s_d",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_ship_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "ws_s_hd",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_ship_hdemo_sk) REFERENCES household_demographics(hd_demo_sk)"
+      },
+      {
+        "name": "ws_sm",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_ship_mode_sk) REFERENCES ship_mode(sm_ship_mode_sk)"
+      },
+      {
+        "name": "ws_t",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_sold_time_sk) REFERENCES time_dim(t_time_sk)"
+      },
+      {
+        "name": "ws_w2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_warehouse_sk) REFERENCES warehouse(w_warehouse_sk)"
+      },
+      {
+        "name": "ws_wp",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_web_page_sk) REFERENCES web_page(wp_web_page_sk)"
+      },
+      {
+        "name": "ws_ws",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (ws_web_site_sk) REFERENCES web_site(web_site_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "web_sales_pkey",
+        "definition": "CREATE UNIQUE INDEX web_sales_pkey ON public.web_sales USING btree (ws_item_sk, ws_order_number)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  },
+  "web_site": {
+    "columns": [
+      {
+        "name": "web_site_sk",
+        "type": "integer",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "web_site_id",
+        "type": "character(16)",
+        "nullable": false,
+        "default": null
+      },
+      {
+        "name": "web_rec_start_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_rec_end_date",
+        "type": "date",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_name",
+        "type": "character varying(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_open_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_close_date_sk",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_class",
+        "type": "character varying(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_manager",
+        "type": "character varying(40)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_mkt_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_mkt_class",
+        "type": "character varying(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_mkt_desc",
+        "type": "character varying(100)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_market_manager",
+        "type": "character varying(40)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_company_id",
+        "type": "integer",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_company_name",
+        "type": "character(50)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_street_number",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_street_name",
+        "type": "character varying(60)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_street_type",
+        "type": "character(15)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_suite_number",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_city",
+        "type": "character varying(60)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_county",
+        "type": "character varying(30)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_state",
+        "type": "character(2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_zip",
+        "type": "character(10)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_country",
+        "type": "character varying(20)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_gmt_offset",
+        "type": "numeric(5,2)",
+        "nullable": true,
+        "default": null
+      },
+      {
+        "name": "web_tax_percentage",
+        "type": "numeric(5,2)",
+        "nullable": true,
+        "default": null
+      }
+    ],
+    "constraints": [
+      {
+        "name": "web_site_pkey",
+        "kind": "p",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "PRIMARY KEY (web_site_sk)"
+      },
+      {
+        "name": "web_d1",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (web_close_date_sk) REFERENCES date_dim(d_date_sk)"
+      },
+      {
+        "name": "web_d2",
+        "kind": "f",
+        "validated": true,
+        "deferrable": false,
+        "deferred": false,
+        "definition": "FOREIGN KEY (web_open_date_sk) REFERENCES date_dim(d_date_sk)"
+      }
+    ],
+    "indexes": [
+      {
+        "name": "web_site_pkey",
+        "definition": "CREATE UNIQUE INDEX web_site_pkey ON public.web_site USING btree (web_site_sk)",
+        "primary": true,
+        "unique": true,
+        "valid": true,
+        "ready": true
+      }
+    ]
+  }
+}

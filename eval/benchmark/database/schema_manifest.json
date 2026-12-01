@@ -1,0 +1,122 @@
+{
+  "snapshot_date": "2026-12-01",
+  "database_contents_included": false,
+  "schemas": [
+    {
+      "database": "tpch_sf1",
+      "observed_at_utc": "2026-12-01T08:45:55.952459+00:00",
+      "postgresql_version": "14.24 (Ubuntu 14.24-0ubuntu0.22.04.1)",
+      "source": "read_only_pg_catalog",
+      "counts": {
+        "p": 8,
+        "f": 8,
+        "tables": 8,
+        "indexes": 8
+      },
+      "all_foreign_keys_validated": true,
+      "files": [
+        {
+          "path": "schema/tpch_sf1_tables.sql",
+          "sha256": "4e2a2f20a0555e153b529450e758b52ce757f09020246ba6352d7e76255704ba"
+        },
+        {
+          "path": "schema/tpch_sf1_constraints.sql",
+          "sha256": "ef3ec054b46104c8d66997555f6d2e43805782949b667e98fe948db32f751f82"
+        }
+      ],
+      "apply_order": [
+        "tpch_sf1_tables.sql",
+        "COPY data using generated column order",
+        "tpch_sf1_constraints.sql",
+        "VACUUM (FREEZE, ANALYZE)"
+      ]
+    },
+    {
+      "database": "tpcds_sf1",
+      "observed_at_utc": "2026-12-01T08:45:56.036493+00:00",
+      "postgresql_version": "14.24 (Ubuntu 14.24-0ubuntu0.22.04.1)",
+      "source": "read_only_pg_catalog",
+      "counts": {
+        "p": 24,
+        "f": 102,
+        "tables": 24,
+        "indexes": 24
+      },
+      "all_foreign_keys_validated": true,
+      "files": [
+        {
+          "path": "schema/tpcds_sf1_tables.sql",
+          "sha256": "3cba1a1fb9d4afb3c4d7780f1c8dddcbe0a644523bac2b652d5a726dbabae175"
+        },
+        {
+          "path": "schema/tpcds_sf1_constraints.sql",
+          "sha256": "0a4f0ff4c556474e4205ed20db86e1152b20496b342b4e51995b9580a017821b"
+        }
+      ],
+      "apply_order": [
+        "tpcds_sf1_tables.sql",
+        "COPY data using generated column order",
+        "tpcds_sf1_constraints.sql",
+        "VACUUM (FREEZE, ANALYZE)"
+      ]
+    },
+    {
+      "database": "tpch_sf10",
+      "observed_at_utc": "2026-12-01T08:45:56.088939+00:00",
+      "postgresql_version": "14.24 (Ubuntu 14.24-0ubuntu0.22.04.1)",
+      "source": "read_only_pg_catalog",
+      "counts": {
+        "p": 8,
+        "f": 8,
+        "tables": 8,
+        "indexes": 8
+      },
+      "all_foreign_keys_validated": true,
+      "files": [
+        {
+          "path": "schema/tpch_sf10_tables.sql",
+          "sha256": "4e2a2f20a0555e153b529450e758b52ce757f09020246ba6352d7e76255704ba"
+        },
+        {
+          "path": "schema/tpch_sf10_constraints.sql",
+          "sha256": "ef3ec054b46104c8d66997555f6d2e43805782949b667e98fe948db32f751f82"
+        }
+      ],
+      "apply_order": [
+        "tpch_sf10_tables.sql",
+        "COPY data using generated column order",
+        "tpch_sf10_constraints.sql",
+        "VACUUM (FREEZE, ANALYZE)"
+      ]
+    },
+    {
+      "database": "tpcds_sf10",
+      "observed_at_utc": "2026-12-01T08:45:56.142893+00:00",
+      "postgresql_version": "14.24 (Ubuntu 14.24-0ubuntu0.22.04.1)",
+      "source": "read_only_pg_catalog",
+      "counts": {
+        "p": 24,
+        "f": 102,
+        "tables": 24,
+        "indexes": 24
+      },
+      "all_foreign_keys_validated": true,
+      "files": [
+        {
+          "path": "schema/tpcds_sf10_tables.sql",
+          "sha256": "3cba1a1fb9d4afb3c4d7780f1c8dddcbe0a644523bac2b652d5a726dbabae175"
+        },
+        {
+          "path": "schema/tpcds_sf10_constraints.sql",
+          "sha256": "0a4f0ff4c556474e4205ed20db86e1152b20496b342b4e51995b9580a017821b"
+        }
+      ],
+      "apply_order": [
+        "tpcds_sf10_tables.sql",
+        "COPY data using generated column order",
+        "tpcds_sf10_constraints.sql",
+        "VACUUM (FREEZE, ANALYZE)"
+      ]
+    }
+  ]
+}

@@ -27,7 +27,7 @@ include = ["rl*", "eval*", "recipe*", "prompt*"]
 
 [tool.setuptools.package-data]
 prompt = ["*.txt", "*.json"]
-eval = ["configs/*.json", "benchmark/*.json", "benchmark/*.md", "benchmark/queries/*.jsonl", "benchmark/database/*.json", "benchmark/database/*.md", "benchmark/database/expected/*.json", "benchmark/database/schema/*.sql", "benchmark/database/licenses/*.txt"]
+eval = ["configs/*.json", "benchmark/*.json", "benchmark/*.md", "benchmark/queries/*.jsonl", "benchmark/database/*.json", "benchmark/database/*.md", "benchmark/database/expected/*.json", "benchmark/database/schema/*.sql", "benchmark/database/schema/*.json", "benchmark/database/licenses/*.txt"]
 "recipe.sql_rewrite" = ["config/*.yaml", "config/*.json", "*.txt"]
 
 [tool.ruff]

@@ -1,6 +1,7 @@
 # Database preparation
 
 Source revisions are listed in `sources.json`. Table definitions are in `schema/`; expected row counts and source-file hashes are in `expected/`.
+Primary keys, foreign keys, and indexes are recorded in `schema_manifest.json` and `schema/*_catalog.json`.
 
 ## TPC-H and TPC-DS
 
@@ -16,7 +17,7 @@ git -C tpcds-kit checkout 5a3a81796992b725c2a8b216767e142609966752
 make -C tpcds-kit/tools -j8 OS=LINUX LINUX_CFLAGS='-O2 -Wall -fcommon'
 ```
 
-Generate SF10 data into separate, empty output directories:
+Generate SF10 evaluation data into separate, empty output directories. Use scale 1 and separate directories for training data:
 
 ```bash
 cd tpch-kit/dbgen
@@ -25,7 +26,25 @@ cd /path/to/tpcds-kit/tools
 ./dsdgen -SCALE 10 -DIR /path/to/raw/tpcds_sf10
 ```
 
-Create the tables with `schema/tpch_sf10_tables.sql` or `schema/tpcds_sf10_tables.sql`. Import the files in column order using `|` as the delimiter and an empty field as NULL. TPC-DS files have an extra trailing delimiter; remove only that extra field, preserving NULL values in the last data column. The evaluation databases have no added primary keys, foreign keys, or indexes. Run `VACUUM (FREEZE, ANALYZE)` after import.
+Create the tables with the matching `schema/*_tables.sql`. Import the files in column order using `|` as the delimiter and an empty field as NULL. TPC-DS files have an extra trailing delimiter; remove only that extra field, preserving NULL values in the last data column.
+
+After import, apply the matching constraints file, then run `VACUUM (FREEZE, ANALYZE)`:
+
+| Database | Constraints file | Primary keys | Foreign keys | Primary-key indexes |
+| --- | --- | ---: | ---: | ---: |
+| TPC-H SF1 | `schema/tpch_sf1_constraints.sql` | 8 | 8 | 8 |
+| TPC-H SF10 | `schema/tpch_sf10_constraints.sql` | 8 | 8 | 8 |
+| TPC-DS SF1 | `schema/tpcds_sf1_constraints.sql` | 24 | 102 | 24 |
+| TPC-DS SF10 | `schema/tpcds_sf10_constraints.sql` | 24 | 102 | 24 |
+
+For example, from this directory:
+
+```bash
+psql -v ON_ERROR_STOP=1 -d tpch_sf10 -f schema/tpch_sf10_constraints.sql
+psql -v ON_ERROR_STOP=1 -d tpcds_sf10 -f schema/tpcds_sf10_constraints.sql
+```
+
+The constraint scripts add primary keys before foreign keys. Apply them once to newly prepared databases; all exported foreign keys are validated. No additional secondary indexes are included. Raw data hashes in `expected/` describe generated data files; use `schema_manifest.json` to verify the database definitions.
 
 ## DSB
 

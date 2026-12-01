@@ -1,0 +1,58 @@
+{
+  "database": "tpch",
+  "scale_factor": 1,
+  "postgresql_version": "PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
+  "tables": [
+    {
+      "table": "customer",
+      "rows": 150000,
+      "raw_sha256": "a035a33a703d3a043ecf97746b4e3a7988316c1c04923fda63231a59d5e46092",
+      "raw_bytes": 24196144
+    },
+    {
+      "table": "lineitem",
+      "rows": 6001215,
+      "raw_sha256": "4feb529dfa255799bbf0243d2f2c5028375dfb684e592eb94775345602aa2728",
+      "raw_bytes": 753862072
+    },
+    {
+      "table": "nation",
+      "rows": 25,
+      "raw_sha256": "7d47bc9397da331054fa92b8fb92e4c074004bad72dcbb893012093218dccf6c",
+      "raw_bytes": 2199
+    },
+    {
+      "table": "orders",
+      "rows": 1500000,
+      "raw_sha256": "3f111871419ea6f319fcc51c235d199b3edf16754c5e100be92927527e5f6c97",
+      "raw_bytes": 170452161
+    },
+    {
+      "table": "part",
+      "rows": 200000,
+      "raw_sha256": "cecd01146ae002aebe47e6b58bd81644df1d51d9c14da3425aea2b4976e02d60",
+      "raw_bytes": 23935125
+    },
+    {
+      "table": "partsupp",
+      "rows": 800000,
+      "raw_sha256": "3a68b7b7757cd3aacccb39c4bc092dc3edf3b7e0e7609a259c39238cae0be41e",
+      "raw_bytes": 118184616
+    },
+    {
+      "table": "region",
+      "rows": 5,
+      "raw_sha256": "5a7c2fe9718db00ff5e5bc82a9ebfa8abc492cc75260d3c0ffb411974f235ab0",
+      "raw_bytes": 384
+    },
+    {
+      "table": "supplier",
+      "rows": 10000,
+      "raw_sha256": "f5699b5df22724f41bee9b8521798d8fc0cecd5beb0bd3bca96547ac58095547",
+      "raw_bytes": 1399184
+    }
+  ],
+  "source_schema_policy_at_collection": "PostgreSQL prompt metadata; native TPC-DS DDL for tables absent from prompts; validated primary/foreign keys and exact prompt indexes",
+  "schema_policy": "Use the 2026-12-01 read-only catalog export and matching constraints file; original data hashes do not describe later schema migrations.",
+  "schema_manifest": "../schema_manifest.json"
+}

@@ -2,7 +2,6 @@
   "database": "tpcds",
   "scale_factor": 10,
   "postgresql_version": "PostgreSQL 14.24 (Ubuntu 14.24-0ubuntu0.22.04.1) on x86_64-pc-linux-gnu, compiled by gcc (Ubuntu 11.4.0-1ubuntu1~22.04.3) 11.4.0, 64-bit",
-  "schema_policy": "preserved source table columns and nullability; no added indexes or constraints",
   "tables": [
     {
       "table": "call_center",
@@ -148,5 +147,8 @@
       "raw_sha256": "850c5407895e60397ce03fdf25358f9b86decd86ae45e92bad476115f2459628",
       "raw_bytes": 12167
     }
-  ]
+  ],
+  "source_schema_policy_at_collection": "preserved source table columns and nullability; no added indexes or constraints",
+  "schema_policy": "Use the 2026-12-01 read-only catalog export and matching constraints file; original data hashes do not describe later schema migrations.",
+  "schema_manifest": "../schema_manifest.json"
 }
